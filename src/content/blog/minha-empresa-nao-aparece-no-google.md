@@ -2,6 +2,7 @@
 title: "Minha empresa não aparece no Google: motivos e como resolver"
 description: "Minha empresa não aparece no Google: como o Google escolhe quem aparece, os motivos mais comuns, como fazer o diagnóstico e quanto tempo leva para corrigir."
 pubDate: 2026-11-20
+updatedDate: 2026-12-06
 author: "Jefferson Lourenço"
 tags: ["Google Meu Negócio", "Diagnóstico", "SEO local"]
 image: "/panoramas/delicia-do-iraja/cards/01-poster.webp"
@@ -58,11 +59,25 @@ Avaliações e respostas fazem parte da proeminência. Um perfil sem avaliaçõe
 
 ## Como fazer um diagnóstico rápido
 
-1. Pesquise o nome exato da empresa no Google. Se nada aparece, o perfil pode não existir, não estar verificado ou estar suspenso.
-2. Entre no painel do Perfil da Empresa e veja se há algum aviso.
+1. Pesquise o nome exato da empresa mais a cidade ou o bairro, no Google e no Google Maps. Se nada aparece, o perfil pode não existir, não estar verificado, estar em análise ou estar suspenso.
+2. Entre no painel do Perfil da Empresa com a conta que administra o perfil e veja se há aviso de não verificado, em análise ou suspenso.
 3. Confira a categoria principal e as secundárias.
 4. Veja se a descrição, os serviços, os horários e as fotos estão completos.
 5. Compare com os três primeiros concorrentes que aparecem para o seu serviço.
+
+## Minha empresa já está verificada e mesmo assim não aparece
+
+Quando o painel não mostra nenhum aviso, o perfil existe e está publicado. Nesse caso o problema quase nunca é técnico: a empresa aparece para o nome dela, mas perde para os concorrentes nas buscas pelo serviço. Aí entram os motivos 3, 4, 5, 7 e 8 acima, e o caminho é melhorar a relevância e a proeminência do perfil. Perfil recém-verificado também leva alguns dias para aparecer de forma estável.
+
+## E se o problema for o site da empresa?
+
+O Perfil da Empresa e o site são coisas diferentes. Se o que não aparece é o site:
+
+1. Pesquise `site:seudominio.com.br` no Google para ver quais páginas já estão no índice.
+2. Cadastre o domínio no Google Search Console e envie o sitemap.
+3. No relatório de páginas, veja quais estão como "Detectada, atualmente não indexada" e use a inspeção de URL para pedir a indexação das mais importantes.
+
+Site novo costuma levar semanas para ter todas as páginas indexadas. Links de outros sites e links internos entre as suas páginas ajudam o Google a encontrá-las.
 
 ## Quanto tempo leva para aparecer depois das correções
 
@@ -93,5 +108,9 @@ Os motivos mais comuns são dados diferentes entre o perfil e a realidade, ender
 ### Quanto tempo demora para aparecer minha empresa no Google?
 
 Depois de verificado, o perfil começa a aparecer. Subir de posição leva mais tempo e depende da concorrência.
+
+### Quanto custa para minha empresa aparecer no Google?
+
+Criar e manter o Perfil da Empresa é gratuito. Pagar só é necessário para anunciar ou para contratar quem faça a otimização. Veja [quanto custa otimizar o Google Meu Negócio](/blog/quanto-custa-otimizar-google-meu-negocio/) e, se ainda não tem perfil, o [passo a passo para colocar seu negócio no Google](/blog/como-colocar-meu-negocio-no-google/).
 
 Se quiser que eu olhe o seu perfil, o trabalho começa pelo [diagnóstico de 10 pontos da otimização do Google Meu Negócio](/google-meu-negocio/).

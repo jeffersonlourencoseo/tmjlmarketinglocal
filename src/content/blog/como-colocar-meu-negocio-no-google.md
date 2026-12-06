@@ -2,6 +2,7 @@
 title: "Como colocar meu negócio no Google: passo a passo gratuito"
 description: "Como colocar meu negócio no Google de graça: criar o Perfil da Empresa, fazer a verificação, preencher o essencial e evitar os erros que derrubam o perfil."
 pubDate: 2026-11-20
+updatedDate: 2026-12-06
 author: "Jefferson Lourenço"
 tags: ["Google Meu Negócio", "Perfil da Empresa", "Passo a passo"]
 image: "/panoramas/los-hermanos/cards/01-poster.webp"
@@ -15,6 +16,14 @@ Abaixo está o passo a passo, do cadastro à verificação, e o que preencher pr
 ## O Google Meu Negócio é gratuito?
 
 Sim. Criar, verificar e manter o Perfil da Empresa no Google não custa nada. Anúncios no Google são outra ferramenta, paga, e não são necessários para aparecer no mapa.
+
+## Minha empresa pode ter um perfil?
+
+Pelas diretrizes do Google, o perfil é para empresas que têm contato presencial com o cliente no horário de funcionamento: o cliente vai até você ou você vai até ele. Não se qualificam empresas somente on-line, escritório virtual (endereço alugado onde a empresa não funciona) e caixa postal como endereço.
+
+## Google Maps e Pesquisa: é o mesmo cadastro
+
+Não existe um cadastro para o Google e outro para o Google Maps. O mesmo Perfil da Empresa aparece nos dois. Quem pergunta "como colocar meu negócio no Google Maps" está procurando este mesmo passo a passo.
 
 ## Antes de começar
 
@@ -31,7 +40,9 @@ Tenha em mãos:
 
 ### 1. Acesse o Perfil da Empresa no Google
 
-Entre em business.google.com com a sua conta e clique para adicionar a sua empresa.
+Entre em business.google.com/add com a sua conta e siga as instruções na tela para adicionar a empresa.
+
+Se a empresa já aparece no Maps sem dono, por exemplo porque um cliente a cadastrou, você não cria outra: abra o perfil e use a opção de reivindicar a empresa. Criar um segundo perfil gera duplicidade.
 
 ### 2. Digite o nome da empresa
 
@@ -51,7 +62,15 @@ Coloque o número que você atende de verdade. Se ainda não tem site, pode deix
 
 ### 6. Faça a verificação
 
-O Google precisa confirmar que a empresa existe e que você é o responsável. A verificação pode ser por vídeo, telefone, e-mail ou outros métodos que o Google oferecer para o seu caso. Sem verificação, o perfil não aparece completo.
+O Google precisa confirmar que a empresa existe e que você é o responsável. É o próprio Google que escolhe os métodos disponíveis, conforme o tipo de empresa, a região e o horário de funcionamento. Os métodos são:
+
+- **Telefone ou SMS**: o código chega por ligação ou mensagem. A ligação precisa ser atendida por uma pessoa, não por atendimento automático.
+- **E-mail**: você segue as instruções enviadas para o endereço mostrado na tela.
+- **Gravação de vídeo**: feita ao vivo pelo app, sem edição, com pelo menos 30 segundos, mostrando a fachada ou as ruas próximas, e uma prova de que você administra a empresa.
+- **Videochamada**: com um atendente do Google, no local, durante o horário de funcionamento.
+- **Correio**: um código chega no endereço. Enquanto espera, não altere nome, endereço nem categoria e não peça outro código, ou o código enviado deixa de valer.
+
+Às vezes o Google pede mais de um método. A análise costuma levar alguns dias úteis. Sem verificação, o perfil não aparece completo.
 
 ## O que preencher primeiro depois da verificação
 
@@ -60,7 +79,7 @@ Com o perfil liberado, complete nesta ordem:
 1. **Horário de funcionamento**, incluindo feriados.
 2. **Descrição**, explicando o que você faz e para quem, com as palavras que seus clientes usam.
 3. **Serviços ou produtos**, cada um com descrição.
-4. **Fotos reais**: fachada, ambiente, equipe e serviços.
+4. **Fotos reais**: fachada, ambiente, equipe e serviços. Para mostrar o ambiente por dentro, existem também as [fotos 360° no Google Meu Negócio](/blog/fotos-360-google-meu-negocio/).
 5. **Atributos**: formas de pagamento, acessibilidade e outros que se aplicam.
 6. **Primeiras avaliações**: peça aos clientes reais e responda todas.
 
@@ -82,8 +101,16 @@ Pelo Perfil da Empresa no Google, seguindo os passos acima. Não há cobrança d
 
 O Google não mostra empresas pelo CNPJ. Ele mostra o Perfil da Empresa. Se você não criou e verificou o perfil, a empresa não aparece no mapa, mesmo com CNPJ ativo.
 
+### Quanto custa para colocar minha empresa no Google?
+
+Nada, se você mesmo fizer. O custo só existe se você contratar alguém para criar e otimizar o perfil ou se decidir anunciar. Veja [quanto custa otimizar o Google Meu Negócio](/blog/quanto-custa-otimizar-google-meu-negocio/).
+
 ### Quanto tempo demora para aparecer?
 
 Depois da verificação, o perfil começa a aparecer. A posição depende da relevância, da distância e da proeminência, e melhora com o perfil completo e ativo.
+
+### Como fazer meu negócio aparecer primeiro no Google?
+
+Não há como pagar para ficar em primeiro no mapa sem anúncio. O que move a posição é a relevância e a proeminência: categoria certa, perfil completo, fotos, avaliações respondidas e atividade constante. Expliquei isso em [SEO no Google Meu Negócio](/blog/seo-google-meu-negocio/). Se o perfil já existe e não aparece, veja [os motivos mais comuns](/blog/minha-empresa-nao-aparece-no-google/).
 
 Se preferir que alguém faça isso por você, veja como funciona a [criação e otimização do Google Meu Negócio](/google-meu-negocio/).
