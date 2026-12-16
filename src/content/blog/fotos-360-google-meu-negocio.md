@@ -1,170 +1,118 @@
 ---
 title: "Fotos 360° no Google Meu Negócio e tour virtual"
-description: "Fotos 360° no Google Meu Negócio: o que são, como publicar no Google Maps, quantas fazer e por que o tour virtual 360 ajuda sua empresa a ser escolhida."
+description: "Fotos 360° no Google Meu Negócio: o que são, como publicar no Google Maps depois do fim do app Street View, o que fotografar e o que elas fazem pelo perfil."
 pubDate: 2026-08-11
-updatedDate: 2026-11-20
+updatedDate: 2026-12-16
 author: "Jefferson Lourenço"
 tags: ["Fotos 360", "Tour virtual", "Google Meu Negócio"]
 image: "/panoramas/restaurante-seu-bicao/cards/04-poster.webp"
 servico: "/fotos-360/"
 ---
 
-Você já entrou em um restaurante, clínica ou loja só porque conhecia o ambiente antes de chegar? Essa é a experiência que as **fotos 360° e o tour virtual** criam no Google Meu Negócio. Em vez de ver duas ou três fotos estáticas, o cliente gira a visão, explora o espaço e toma a decisão de visitar com muito mais confiança.
+Fotos 360° no Google Meu Negócio são imagens que mostram o ambiente inteiro ao redor de um ponto. No Perfil da Empresa, o cliente gira a imagem com o dedo ou com o mouse e vê o lugar por dentro antes de sair de casa. Quando várias delas são ligadas, formam um tour virtual.
 
-Para negócios no Rio de Janeiro, onde a concorrência por atenção local é feroz, o tour virtual virou um diferencial real. Dados de 2026 mostram que perfis com fotos 360° geram **42% mais pedidos de rota**, **35% mais cliques no site** e ficam **3 a 5 vezes mais tempo** sendo visualizados do que perfis com fotos comuns.
+Este guia é para quem tem um espaço que recebe clientes, como restaurante, clínica, loja, barbearia ou academia, e quer saber se vale a pena e como publicar.
 
-Neste artigo, vou explicar por que as fotos 360° funcionam, como elas impactam o ranqueamento e como publicá-las no seu perfil — ou contratar quem faça isso por você.
+**O que você vai ver neste guia:**
 
-> **Key Takeaways**
-> - Fotos 360° geram **42% mais pedidos de rota** e **35% mais cliques no site** no Google Meu Negócio.
-> - Usuários passam **3 a 5 vezes mais tempo** em perfis com tour virtual.
-> - Restaurantes com tour virtual chegam a ter **38% mais reservas** via busca local.
-> - O conteúdo 360° reforça sinais de proeminência, um dos três pilares do ranqueamento local.
+- o que são fotos 360° e tour virtual;
+- o que elas fazem e o que não fazem pelo seu perfil;
+- como publicar hoje, já que o app Street View saiu do ar;
+- o que fotografar e como se preparar.
 
-## O que são fotos 360° no Google Meu Negócio?
+## Resumo rápido
 
-Fotos 360°, também chamadas de fotos esféricas, são imagens que capturam todo o ambiente ao redor de um ponto. Quando publicadas no Google Meu Negócio, o cliente pode arrastar o dedo na tela do celular ou mover o mouse no computador para olhar para cima, para baixo e para os lados — como se estivesse no local.
-
-Quando várias fotos 360° são conectadas, formam um **tour virtual navegável**. O cliente entra pela fachada, atravessa a recepção, visita a área de atendimento e explora detalhes do ambiente. É a mesma tecnologia do Google Street View, aplicada dentro do seu estabelecimento.
-
-Esse tipo de conteúdo aparece diretamente na aba de fotos do Perfil da Empresa no Google e pode ser destacado no Google Maps quando o usuário busca por negócios da sua categoria no Rio de Janeiro.
-
-## Por que o tour virtual converte mais clientes?
-
-A decisão de visitar um lugar novo envolve incerteza. O cliente se pergunta: "O ambiente é limpo? É aconchegante? Tem espaço? É como eu imaginei?" Fotos estáticas respondem parte disso, mas o tour virtual elimina a dúvida de forma muito mais completa.
-
-Dados compilados por especialistas em SEO local mostram que:
-
-- **76% das pessoas** que fazem uma busca local visitam um estabelecimento físico dentro de 24 horas.
-- Empresas com tour virtual têm **o dobro de probabilidade** de despertar interesse do consumidor.
-- Clínicas e consultórios reduzem até **25% de faltas na primeira consulta** quando o paciente já conhece o ambiente.
-- Academias e estúdios de fitness relatam **30% a 45% a mais** na conversão de passes experimentais.
-
-No Rio de Janeiro, onde o trânsito e a distância são barreiras reais, fazer com que o cliente se sinta seguro antes de sair de casa é uma vantagem enorme.
-
-## Como as fotos 360° ajudam no ranqueamento?
-
-O ranqueamento local do Google depende de relevância, proximidade e proeminência. As fotos 360° atuam principalmente na **proeminência** — sinais de engajamento e popularidade que mostram que o perfil é ativo, útil e confiável.
-
-Aqui estão os efeitos práticos:
-
-### 1. Aumenta o tempo de permanência no perfil
-
-Quando um usuário interage com uma foto 360°, ele passa mais tempo no perfil. O Google interpreta isso como um sinal positivo: o conteúdo é relevante e está prendendo a atenção.
-
-### 2. Gera mais cliques e rotas
-
-Perfis com fotos 360° recebem, em média, **42% mais pedidos de direção** e **35% mais cliques no site**. Mais interações geram mais sinais de engajamento para o algoritmo.
-
-### 3. Diferencia o perfil da concorrência
-
-A maioria dos negócios ainda usa apenas fotos comuns. Ter um tour virtual coloca seu perfil em outro patamar de credibilidade visual. No mapa, isso pode ser o critério que faz o cliente escolher você em vez do concorrente ao lado.
-
-### 4. Reforça o conteúdo rico em mídia
-
-O Google valoriza perfis completos e ricos em mídia. Perfis com mais de 100 fotos — incluindo 360° — geram, em média, **520% mais ligações**, **2.717% mais pedidos de direção** e **1.065% mais cliques no site**.
-
-## Em quais tipos de negócio o tour virtual mais funciona?
-
-Embora qualquer empresa com ambiente físico possa se beneficiar, alguns setores têm retorno especialmente forte:
-
-| Setor | Benefício típico |
+| Pergunta | Resposta curta |
 |---|---|
-| Restaurantes e bares | Até **38% mais reservas** via busca local |
-| Clínicas e consultórios | **25% menos faltas** na primeira consulta |
-| Academias e estúdios | **30% a 45% a mais** conversão de passes |
-| Hotéis e pousadas | Mais reservas diretas e menor dependência de OTAs |
-| Lojas e comércios | Clientes mais qualificados que já conhecem o espaço |
-| Imobiliárias | Filtra visitas físicas e atrai compradores de outras regiões |
+| O que é? | Uma foto esférica do ambiente, que o cliente gira na tela. |
+| Ajuda a ranquear? | O Google não cita fotos 360° entre os fatores de classificação. Elas ajudam o cliente a conhecer o lugar. |
+| Como publicar? | Pelo Google Maps (app ou computador) ou por ferramentas de terceiros. |
+| O app Street View ainda existe? | Não. Ele foi retirado em 2023. |
 
-No Rio de Janeiro, restaurantes da Zona Sul, clínicas da Barra, lojas do Centro e academias da Zona Norte são exemplos de negócios que já têm muito a ganhar com essa tecnologia.
+## O que são fotos 360° e tour virtual
 
-## Como publicar fotos 360° no Google Meu Negócio?
+Uma foto 360°, também chamada de foto esférica, registra tudo ao redor da câmera: frente, lados, teto e chão. Na tela, o cliente arrasta a imagem e olha em qualquer direção, como se estivesse no local.
 
-Existem três caminhos principais:
+O tour virtual é um conjunto dessas fotos ligadas entre si. O cliente entra pela fachada, passa pela recepção e chega à área de atendimento. É a mesma ideia do Street View, aplicada dentro do seu espaço.
 
-### 1. Pelo app Google Street View
+## O que as fotos 360° fazem pelo seu perfil
 
-É possível capturar fotos 360° com o próprio celular usando o app Google Street View. O resultado depende muito da qualidade da câmera e da iluminação do ambiente. Funciona bem para testes, mas costuma não ter a mesma qualidade profissional.
+A principal função é mostrar o lugar. Quem vai visitar um espaço pela primeira vez quer saber como ele é, se tem lugar para sentar, se é organizado e como é a entrada. A foto 360° responde isso de uma vez.
 
-### 2. Upload manual de imagens equiretangulares
+Sobre o ranqueamento, é preciso ser honesto. Segundo o Google, a classificação local depende de três fatores: relevância, distância e destaque (GOOGLE, [2026a]). O destaque leva em conta, por exemplo, quantos sites mencionam a empresa e quantas avaliações ela tem. A mesma página diz que fotos e vídeos ajudam a mostrar o que a empresa oferece, mas não as coloca como fator de classificação (GOOGLE, [2026a]).
 
-Se você já tem fotos 360° feitas por uma câmera específica, pode fazer o upload pelo Google Maps ou por plataformas parceiras. A imagem precisa estar no formato equiretangular correto para o Google reconhecer como foto esférica.
+Por isso, encare as fotos 360° como um reforço para o cliente escolher você, e não como um atalho para subir no mapa.
 
-### 3. Contratar um fotógrafo certificado
+## Como publicar fotos 360° no Google Maps hoje
 
-A forma mais profissional é contratar um **Google Trusted Photographer** ou um especialista em fotos 360° no Rio de Janeiro. Ele captura os pontos certos, conecta o tour e publica no perfil com qualidade. O investimento médio para pequenos negócios costuma variar entre R$ 800 e R$ 2.500, dependendo do tamanho do ambiente.
+O app Google Street View era o caminho mais usado para publicar fotos 360°. Segundo o aviso do Google reproduzido na comunidade de ajuda do Maps, o app foi retirado em março de 2023 (GOOGLE MAPS COMMUNITY, 2023). Hoje os caminhos são estes:
 
-A TMJL Marketing Local oferece esse serviço no Rio de Janeiro, com foco em pequenas e médias empresas. Fazemos a captura, a edição e a publicação diretamente no seu Perfil da Empresa no Google.
+1. **Google Maps no celular ou no computador:** a foto 360° é enviada para o local da empresa no mapa.
+2. **Ferramentas de terceiros:** servem para ligar várias fotos e montar o tour virtual.
+3. **Street View Publish API:** é a interface do Google que permite a outros programas publicar fotos 360° no Maps, com posição e ligação entre elas (GOOGLE, [2026c]). É usada por quem desenvolve essas ferramentas.
 
-## Quantas fotos 360° você precisa?
+Um cuidado: a foto precisa estar no formato esférico (equirretangular). Uma foto panorâmica comum, feita no modo panorama do celular, não vira foto 360°.
 
-Não é preciso cobrir cada centímetro do espaço. O ideal é capturar os pontos estratégicos que contam a história do negócio:
+## O que fotografar
 
-1. **Fachada e entrada** — onde o cliente chega.
-2. **Recepção ou área de espera** — primeira impressão.
-3. **Área de atendimento principal** — onde o serviço acontece.
-4. **Ambientes diferenciados** — salas especiais, áreas VIP, decoração.
-5. **Detalhes que geram confiança** — limpeza, organização, equipamentos.
+Pense no caminho que o cliente faz quando chega. Os pontos mais úteis costumam ser:
 
-Para a maioria dos pequenos negócios, **5 a 10 fotos 360°** já formam um tour virtual completo e eficiente.
+1. **Fachada e entrada**, para a pessoa reconhecer o lugar na rua.
+2. **Recepção ou espera**, onde ela fica primeiro.
+3. **Área de atendimento**, onde o serviço acontece.
+4. **Ambientes que diferenciam o negócio**, como uma sala especial ou um espaço externo.
 
-## Dicas para um tour virtual que converte
+Não é preciso fotografar cada canto. O tour precisa mostrar o que ajuda o cliente a decidir.
 
-- **Capture em dias claros.** A iluminação natural deixa o ambiente mais convidativo.
-- **Organize o espaço antes.** Tire o que não precisa aparecer e deixe o ambiente como o cliente verá.
-- **Mantenha o geotag correto.** Cada foto deve estar associada ao endereço real do negócio.
-- **Renove após reformas.** Se o ambiente mudou, o tour precisa refletir isso.
-- **Combine com fotos tradicionais.** O tour virtual complementa, não substitui, as fotos normais do perfil.
+## Como se preparar para a sessão
 
-## Quanto custa e quanto tempo leva?
+- **Arrume o espaço antes.** Tire o que não precisa aparecer e deixe o ambiente como o cliente vai encontrar.
+- **Cuide da luz.** Acenda as luzes e abra as cortinas. Ambiente escuro perde detalhes.
+- **Combine o horário.** Com o espaço vazio, a foto fica mais limpa e ninguém aparece sem querer.
+- **Refaça depois de reformas.** Se o ambiente mudou, o tour precisa mostrar o que existe hoje.
 
-Uma sessão profissional de fotos 360° no Rio de Janeiro costuma levar entre 1 e 3 horas, dependendo do tamanho do estabelecimento. A publicação no Google Meu Negócio pode acontecer no mesmo dia ou em poucos dias úteis.
+As fotos 360° não substituem as fotos comuns do perfil. Para essas, o Google pede arquivos JPG ou PNG de 10 KB a 5 MB, com resolução recomendada de 720 por 720 pixels (GOOGLE, [2026b]).
 
-O retorno começa a aparecer rapidamente: perfis com tour virtual costumam mostrar aumento de engajamento nas primeiras semanas, e o impacto nas reservas, ligações e visitas se acumula ao longo dos meses.
+## Exemplos de tour virtual
 
-## Veja exemplos reais no portfólio
+No [portfólio](/portfolio/) estão os tours que a TMJL publicou, como barbearias, clínicas, restaurantes, uma escola e uma academia. Abra um deles para ver como o tour fica na prática.
 
-A TMJL já publicou tours virtuais para restaurantes, clínicas, academias, lojas e prestadores de serviço no Rio de Janeiro. Você pode conferir nossa galeria completa de fotos 360° e entender como o tour virtual fica no perfil do Google Meu Negócio.
+O serviço de fotos 360° da TMJL é feito apenas na cidade do Rio de Janeiro. Veja como funciona na página de [fotos 360° e tour virtual](/fotos-360/).
 
-<a href="/fotos-360/" class="text-accent font-semibold hover:text-accent-light transition-colors">Ver portfólio 360° →</a>
+## Resumindo
+
+- Foto 360° mostra o ambiente inteiro, e várias delas formam um tour virtual.
+- O Google não lista fotos 360° entre os fatores de classificação local. O ganho está na decisão do cliente.
+- O app Street View saiu do ar em 2023. Hoje a publicação é pelo Google Maps ou por ferramentas de terceiros.
+- Fotografe o caminho do cliente: fachada, recepção e área de atendimento.
+- Prepare o espaço e refaça o tour depois de reformas.
+
+Se o seu perfil ainda tem pouca coisa além das fotos, comece pela [otimização do Google Meu Negócio](/google-meu-negocio/) e leia também [como colocar seu negócio no Google](/blog/como-colocar-meu-negocio-no-google/).
 
 ## Perguntas frequentes
 
 ### Posso fazer fotos 360° com o celular?
 
-Sim, pelo app Google Street View. No entanto, a qualidade profissional é superior e transmite mais credibilidade para o cliente.
+Só com acessório ou aplicativo que gere a foto esférica completa. O modo panorama comum do celular não serve.
 
-### O tour virtual ajuda mesmo no ranqueamento?
+### As fotos 360° ajudam no ranqueamento?
 
-Sim, indiretamente. Ele aumenta o tempo de permanência, cliques e rotas — sinais que o Google usa para medir a proeminência do perfil.
+O Google não as cita como fator de classificação. Elas ajudam o cliente a conhecer o lugar e a escolher a sua empresa.
 
-### Quanto tempo dura um tour virtual no Google Meu Negócio?
+### O tour virtual fica no perfil para sempre?
 
-Depois de publicado, ele fica disponível indefinidamente. O ideal é renovar quando o ambiente passar por reformas ou mudanças significativas.
+Ele fica publicado no Maps. O ideal é refazer quando o ambiente mudar.
 
-### Quais negócios no Rio mais se beneficiam?
+### Quais negócios aproveitam mais?
 
-Restaurantes, bares, clínicas, academias, salões de beleza, barbearias, lojas, hotéis e imobiliárias são os que mais aproveitam o tour virtual no Rio de Janeiro.
-
-### Vocês fazem fotos 360° em qualquer bairro do Rio?
-
-Atendo toda a cidade do Rio de Janeiro, em qualquer bairro, incluindo regiões próximas. Entre em contato para verificar disponibilidade na sua região.
-
-## Conclusão
-
-As fotos 360° e o tour virtual são uma das ferramentas de marketing local com **melhor custo-benefício** para quem tem um negócio físico no Rio de Janeiro. Elas aumentam a confiança do cliente, diferenciam o perfil da concorrência e geram sinais de engajamento que fortalecem o ranqueamento no Google Maps.
-
-Se você quer que seus clientes conheçam o ambiente antes de sair de casa, invista em fotos 360°. E se precisar de ajuda para capturar e publicar, a **TMJL Marketing Local** está pronta para fazer isso pelo seu negócio.
-
----
+Os que recebem clientes no local, como restaurantes, clínicas, lojas, barbearias, escolas e academias.
 
 ## Fontes
 
-- Searchlab, "Google Business Profile Statistics 2026", 2026 — https://searchlab.nl/en/statistics/google-business-profile-statistics-2026
-- Google Street View / Oxera, "Power of maps listings", material oficial — https://static.googleusercontent.com/media/www.google.com/en//streetview/hire/Power-of-maps-listings.pdf
-- Travvir, "Google Business Virtual Tour & Business View: Add 360 Photos", 2026 — https://travvir.com/blog/en/google-business-virtual-tour
-- Travvir, "360 Photos & Local SEO: How They Boost Rankings", 2026 — https://travvir.com/blog/en/360-photos-local-seo
-- BomScript, "5 Provas: Tour Virtual 360 Aumenta Vendas Presenciais de Negócios Locais", 2025 — https://www.bomscript.com.br/como-tour-virtual-360-aumenta-vendas-presenciais-de-negocios-locais
-- Tour Brasil 360, "Tour virtual aumentam o engajamento?", 2025 — https://tourbrasil360.com/blog/tour-virtual-aumentam-o-engajamento/
-- Moz, "Google Business Photos May Correlate With Higher Local Search Ranking", 2012 — https://moz.com/blog/google-business-photos-may-correlate-with-higher-local-search-ranking-although-not-a-magic-bullet
+GOOGLE. **Dicas para melhorar sua classificação local no Google**. Ajuda do Perfil da Empresa no Google, [2026a]. Disponível em: https://support.google.com/business/answer/7091?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Gerenciar fotos e vídeos do Perfil da Empresa**. Ajuda do Perfil da Empresa no Google, [2026b]. Disponível em: https://support.google.com/business/answer/6103862?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Street View Publish API**. Google for Developers, [2026c]. Disponível em: https://developers.google.com/streetview/publish. Acesso em: 16 dez. 2026.
+
+GOOGLE MAPS COMMUNITY. **Why is Google removing their StreetView App?** Comunidade do Google Maps, 2023. Disponível em: https://support.google.com/maps/thread/200255151/why-is-google-removing-their-streetview-app?hl=en. Acesso em: 16 dez. 2026.

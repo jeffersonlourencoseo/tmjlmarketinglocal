@@ -1,205 +1,157 @@
 ---
 title: "Como responder avaliações no Google: exemplos prontos"
-description: "Como responder avaliações no Google Meu Negócio, positivas e negativas, com modelos prontos, boas práticas e o que fazer com avaliações falsas."
+description: "Como responder avaliações no Google Meu Negócio: passo a passo, modelos para avaliações positivas e negativas, o que é proibido e como denunciar as falsas."
 pubDate: 2026-08-11
-updatedDate: 2026-11-20
+updatedDate: 2026-12-16
 author: "Jefferson Lourenço"
 tags: ["Avaliações", "Reputação", "Google Meu Negócio"]
 image: "/panoramas/barbearia-patrick-menezes/cards/02-poster.webp"
 servico: "/google-meu-negocio/"
 ---
 
-Você sabe o que os clientes fazem antes de ligar para o seu negócio? **87% leem as avaliações do Google**. E não é só a nota que importa: **79% leem principalmente as respostas às avaliações negativas**. A forma como você responde pode ser a diferença entre ganhar ou perder um cliente.
+Para responder avaliações no Google, entre no Perfil da Empresa, abra "Ler avaliações", clique em "Responder" ao lado da avaliação, escreva e envie (GOOGLE, [2026d]). A resposta fica pública, embaixo da avaliação, em nome da empresa. Quem avaliou recebe um aviso.
 
-Em 2026, a gestão de avaliações deixou de ser questão de educação e virou fator de ranqueamento. Empresas que respondem a avaliações dentro de 24 horas têm uma nota média **0,12 ponto maior** do que as que ignoram. Além disso, empresas que respondem a mais de 25% das avaliações faturam, em média, **35% a mais**.
+Este guia é para quem cuida do perfil da própria empresa e quer responder bem, sem cair nas regras que o Google proíbe.
 
-Neste artigo, vou mostrar como responder avaliações positivas e negativas no Google Meu Negócio, com exemplos prontos que você pode usar hoje mesmo.
+**O que você vai ver neste guia:**
 
-> **Key Takeaways**
-> - **87% dos consumidores** leem avaliações antes de escolher um negócio.
-> - Empresas que respondem às avaliações faturam **35% a mais** do que as que não respondem.
-> - Use o framework **AERO**: Agradeça, Empatize, Resolva, Ofereça.> - Responda avaliações negativas em até **24 horas** e positivas em até 48 horas.
-> - Nunca peça publicamente para o cliente apagar a avaliação: é contra as diretrizes do Google.
+- o passo a passo para responder;
+- o que o Google recomenda para uma boa resposta;
+- modelos para avaliações positivas e negativas;
+- o que é proibido e como denunciar avaliação falsa;
+- como receber mais avaliações reais.
 
-## Por que responder avaliações é tão importante?
+## Resumo rápido
 
-As avaliações são a prova social do seu negócio. Elas dizem mais sobre você do que qualquer anúncio. Mas o que muitos empresários esquecem é que **a resposta também é parte da avaliação**.
+| Situação | O que fazer |
+|---|---|
+| Avaliação positiva | Agradeça pelo nome e cite o que a pessoa elogiou. |
+| Avaliação negativa | Seja educado, peça desculpas se for o caso e leve a conversa para o privado. |
+| Avaliação falsa ou ofensiva | Denuncie pelo perfil. Não denuncie só porque discorda. |
+| Pedir avaliações | Peça a todos os clientes, sem oferecer nada em troca. |
 
-Quando um cliente lê uma avaliação negativa sem resposta, ele imagina que o negócio não se importa. Quando vê uma resposta profissional, educada e propositiva, ele vê uma empresa que cuida do cliente mesmo depois da venda.
+## Como responder pelo Perfil da Empresa
 
-Dados de 2026 mostram que:
+1. Acesse business.google.com com a conta que administra o perfil.
+2. Clique em **Ler avaliações**.
+3. Ao lado da avaliação, clique em **Responder**.
+4. Escreva a resposta e clique em **Responder** de novo.
 
-- **96% dos consumidores** leem avaliações antes de escolher um local.
-- **76% dizem** que a resposta da empresa influencia a decisão de compra.
-- **45% dos consumidores** têm mais chance de visitar um negócio que responde bem a avaliações negativas.
-- **73% das pessoas** dão atenção apenas a avaliações dos últimos 30 dias — a recência importa.
+O perfil precisa estar verificado para responder. O Google analisa as respostas antes de publicar. Em geral isso leva até 10 minutos, mas pode chegar a 30 dias (GOOGLE, [2026d]). Para mudar uma resposta, use **Editar** ou **Excluir** no mesmo lugar.
 
-Ou seja: responder mal ou não responder é deixar dinheiro na mesa.
+## O que o Google recomenda para uma boa resposta
 
-## Regras de ouro antes de responder qualquer avaliação
+A ajuda do Google dá estas orientações (GOOGLE, [2026c]):
 
-Antes de escrever a resposta, lembre-se de:
+- seja gentil e profissional;
+- escreva respostas curtas e simples;
+- responda quando tiver uma informação nova ou útil;
+- nas negativas, proteja a privacidade do cliente e não faça ataques pessoais;
+- seja honesto e peça desculpas quando for o caso;
+- assine com seu nome ou suas iniciais;
+- responda em tempo razoável.
 
-1. **Respire.** Avaliações negativas mexem com emoção. Espere pelo menos 30 minutos antes de responder.
-2. **Personalize.** Use o nome do cliente e mencione algo específico do comentário.
-3. **Mantenha o tom profissional.** Você está escrevendo para quem vai ler no futuro, não só para o autor da avaliação.
-4. **Ofereça um próximo passo.** Leve a conversa para um canal privado quando necessário.
-5. **Assine com nome ou nome da empresa.** Isso humaniza a resposta.
-6. **Nunca exponha dados pessoais.** Não cite CPF, endereço ou valores de compra publicamente.
-7. **Não peça para apagar a avaliação.** É contra as diretrizes do Google e passa uma má impressão.
+Na prática, um roteiro simples ajuda: agradeça, mostre que entendeu, diga o que foi feito e ofereça um próximo passo.
 
-## Framework AERO: a estrutura que funciona
+## Modelos para avaliações positivas
 
-O framework AERO ajuda a organizar qualquer resposta:
+Troque o nome e o detalhe por algo que a pessoa escreveu de verdade.
 
-| Letra | Significado | O que fazer |
-|---|---|---|
-| **A** — Agradeça | Reconheça o tempo do cliente | "Obrigado pelo feedback, [Nome]." |
-| **E** — Empatize | Mostre que entende a frustração | "Entendemos o transtorno com o atraso." |
-| **R** — Resolva | Explique o que foi feito | "Já conversamos com a equipe responsável." |
-| **O** — Ofereça | Dê um próximo passo concreto | "Me chame no WhatsApp para resolvermos." |
+### Resposta curta
 
-Essa estrutura funciona tanto para avaliações negativas quanto para as positivas, com pequenos ajustes de tom.
+> "Obrigado, Ana! Que bom que gostou do atendimento. Esperamos você de novo. Jefferson, TMJL."
 
-## Como responder avaliações positivas
+### Citando o que a pessoa elogiou
 
-Avaliações positivas parecem fáceis, mas uma resposta genérica perde a chance de reforçar a relação. Veja exemplos:
+> "Obrigado pelo comentário, Ricardo! Fico feliz que o perfil da sua empresa ficou completo e organizado. Conte comigo para o que precisar. Jefferson, TMJL Marketing Local."
 
-### Exemplo 1 — resposta curta e calorosa
-> "Oi, Ana! Muito obrigado pela avaliação. Ficamos felizes em saber que gostou do atendimento. Esperamos te ver novamente em breve. Equipe TMJL."
+## Modelos para avaliações negativas
 
-### Exemplo 2 — reforçando o diferencial
-> "Obrigado, Ricardo! É gratificante saber que nosso trabalho de otimização trouxe resultados para o seu negócio. Conte com a gente para continuar crescendo no Google. Jefferson, TMJL Marketing Local."
+### Atraso ou falha no atendimento
 
-### Exemplo 3 — convidando o cliente a voltar
-> "Muito obrigado pelo carinho, Fernanda! Foi um prazer te atender. Qualquer nova dúvida sobre o Google Meu Negócio, estamos por aqui. Abraços, TMJL."
+> "Olá, Carlos. Peço desculpas pelo atraso. Não é o que buscamos. Já revimos o processo com a equipe. Se puder, me chame no WhatsApp (21) 99775-1577 para conversarmos. Jefferson, TMJL."
 
-## Como responder avaliações negativas
+### Resultado abaixo do esperado
 
-Aqui está onde a resposta realmente vale dinheiro. Use o framework AERO e adapte conforme a situação.
+> "Olá, Mariana. Sinto muito que o resultado não atendeu à sua expectativa. Quero entender o que aconteceu. Pode me chamar no WhatsApp (21) 99775-1577? Jefferson, TMJL."
 
-### Exemplo 1 — atraso no atendimento
-> "Oi, Carlos. Peço desculpas pelo atraso no atendimento, isso não é o padrão que buscamos. Já conversamos com a equipe para reorganizar a escala. Se quiser, me chame no WhatsApp (21) 96548-3234 para conversarmos melhor. Equipe TMJL Marketing Local."
+### Nota baixa sem comentário
 
-### Exemplo 2 — resultado abaixo da expectativa
-> "Olá, Mariana. Sentimos muito que não atendemos suas expectativas. Seu feedback é importante para melhorarmos. Pode nos chamar no WhatsApp? Quero entender o que aconteceu e ver como podemos resolver. Jefferson, TMJL."
+> "Olá! Vimos sua avaliação e queremos entender o que não foi bom. Se puder, conte pelo WhatsApp (21) 99775-1577. Obrigado. Jefferson, TMJL."
 
-### Exemplo 3 — avaliação de 1 estrela sem comentário
-> "Oi! Vimos sua avaliação e gostaríamos de entender o que não foi bom na sua experiência. Se puder nos contar por WhatsApp (21) 96548-3234, vamos fazer o possível para resolver. Obrigado. Equipe TMJL."
+### Pessoa que não foi cliente
 
-### Exemplo 4 — confusão com outro estabelecimento
-> "Olá, Roberto. Obrigado pelo comentário. Não localizamos seu atendimento aqui nos registros. Somos a TMJL Marketing Local, na Av. Vicente de Carvalho, 909, sala 2105, Vila da Penha. Se realmente passou por aqui, me chame no WhatsApp que investigo pessoalmente. Abraços, Jefferson."
+> "Olá, Roberto. Não encontramos seu atendimento em nossos registros. Talvez tenha sido outra empresa. Se foi conosco, me chame no WhatsApp (21) 99775-1577 que verifico pessoalmente. Jefferson, TMJL."
 
-### Exemplo 5 — problema já resolvido em particular
-> "Oi, Patrícia. Que bom que conseguimos resolver o ocorrido pelo WhatsApp. Ficamos à disposição se precisar de mais alguma coisa e esperamos uma nova oportunidade de te atender melhor. Equipe TMJL."
+Em nenhuma resposta cite dados do cliente, como valores, documentos ou endereço.
 
-## Tempo ideal de resposta
+## O que o Google proíbe
 
-A velocidade conta. Veja os prazos recomendados:
+A política de conteúdo do Maps proíbe o engajamento falso (GOOGLE, [2026a]). Isso inclui:
 
-| Tipo de avaliação | Tempo ideal | Tempo máximo |
-|---|---|---|
-| 1 a 2 estrelas | Até 4 horas | 24 horas |
-| 3 estrelas | Até 24 horas | 48 horas |
-| 4 a 5 estrelas | Até 48 horas | 1 semana |
+- oferecer pagamento, desconto, brinde ou serviço em troca de avaliação, de mudança de nota ou de remoção de avaliação negativa;
+- pedir avaliações só aos clientes satisfeitos, ou desencorajar as negativas;
+- pressionar o cliente a avaliar na hora, no local;
+- avaliações de quem tem conflito de interesse, como funcionários, ex-funcionários, parentes ou concorrentes;
+- publicar avaliações no perfil de um concorrente para prejudicá-lo.
 
-Empresas que respondem dentro de 24 horas costumam ter uma nota média mais alta ao longo do tempo. A resposta rápida mostra que o negócio está ativo e preocupado com o cliente.
+Pedir avaliações é permitido, desde que seja a todos e sem recompensa (GOOGLE, [2026a]).
 
-## Como lidar com avaliações falsas ou inapropriadas
+## Como denunciar uma avaliação falsa ou ofensiva
 
-Nem toda avaliação negativa é legítima. Se você identificar uma avaliação claramente falsa, de concorrente, com linguagem ofensiva ou com dados pessoais expostos, pode denunciar ao Google.
+1. No Perfil da Empresa, abra **Ler avaliações**.
+2. Ao lado da avaliação, clique em **Denunciar**.
+3. Escolha o motivo e clique em **Enviar denúncia**.
 
-Para denunciar, vá em "Ler avaliações" no Perfil da Empresa, clique nos três pontos ao lado da avaliação e selecione "Denunciar". O Google leva de **3 a 20 dias úteis** para analisar. Enquanto isso, responda de forma profissional caso a avaliação permaneça visível.
+A análise normalmente leva vários dias, e o andamento aparece na Ferramenta de Gerenciamento de Avaliações. Se o Google não remover, é possível fazer um único recurso por avaliação (GOOGLE, [2026b]). O próprio Google avisa: não denuncie uma avaliação só porque discorda dela. Enquanto isso, responda com calma, porque outras pessoas vão ler.
 
-Situações em que vale denunciar:
+## Como receber mais avaliações reais
 
-- Avaliação de alguém que nunca foi cliente.
-- Linguagem ofensiva, discriminatória ou ameaçadora.
-- Conflito de interesse, como ex-funcionário ou concorrente.
-- Exposição de dados pessoais.
-- Spam ou conteúdo promocional de outra empresa.
+- **Peça logo depois do atendimento**, enquanto a experiência está fresca.
+- **Envie o link ou o QR code de avaliação** do seu perfil, que o Google permite gerar (GOOGLE, [2026c]).
+- **Peça a todos os clientes**, não só aos que você acha que vão elogiar.
+- **Responda as avaliações que chegarem.** Isso mostra que a empresa lê e se importa.
 
-## Como aumentar o volume de avaliações reais
+Para deixar uma avaliação, o cliente precisa estar conectado a uma Conta do Google (GOOGLE, [2026c]). Se o seu perfil ainda não aparece no mapa, resolva isso antes: veja [minha empresa não aparece no Google](/blog/minha-empresa-nao-aparece-no-google/).
 
-Responder bem é fundamental, mas você também precisa de novas avaliações constantes. Aqui estão formas éticas de incentivar clientes satisfeitos:
+## Resumindo
 
-- **Peça no momento certo.** Logo depois de uma experiência positiva, quando o cliente ainda está satisfeito.
-- **Crie um link direto.** O Google permite gerar um link curto para avaliação. Envie por WhatsApp, e-mail ou SMS.
-- **Use QR Codes.** Imprima um QR Code na recepção ou no comprovante.
-- **Agradeça publicamente.** Quando responde avaliações positivas, você reforça o comportamento.
-- **Nunca ofereça recompensa em troca de avaliação.** Isso viola as diretrizes do Google.
+- Responda pelo Perfil da Empresa, em "Ler avaliações".
+- Seja gentil, curto e honesto, e assine a resposta.
+- Nas negativas, leve a conversa para o privado e não exponha o cliente.
+- Nunca ofereça nada em troca de avaliação nem peça só aos satisfeitos.
+- Denuncie só o que viola a política, não o que você discorda.
 
-Perfis com **50 ou mais avaliações** têm **266% mais chance** de aparecer no top 3 do mapa. Não espere acontecer sozinho: peça ativamente, mas com ética.
-
-## Erros que destroem a reputação
-
-Evite essas armadilhas comuns:
-
-- **Copiar e colar a mesma resposta.** O Google e os clientes percebem.
-- **Responder com raiva ou sarcasmo.** Mesmo que a avaliação seja injusta, a resposta profissiona é o que fica.
-- **Negar o problema sem investigar.** Sempre reconheça e ofereça verificar.
-- **Demorar semanas para responder.** Isso passa desleixo.
-- **Responder avaliações antigas sem contexto.** Se for muito tarde, ainda assim responda pedindo desculpas pela demora.
-
-## Posso usar IA para responder avaliações?
-
-Sim, a IA pode ajudar a criar rascunhos, especialmente se você recebe muitas avaliações. Mas **sempre revise antes de publicar**. A resposta precisa ter:
-
-- Nome do cliente.
-- Menção específica ao caso.
-- Tom humano e da marca.
-- Próximo passo concreto.
-
-A IA acelera, mas a aprovação final deve ser sua. Uma resposta que parece robótica pode prejudicar mais do que ajudar.
-
-## Quando contratar uma agência para gerenciar avaliações?
-
-Se o seu negócio recebe muitas avaliações por mês, ou se você não tem tempo para responder todas em até 24 horas, vale contratar ajuda especializada. Uma agência de SEO local pode:
-
-- Responder todas as avaliações no prazo.
-- Criar estratégia para aumentar o volume de reviews reais.
-- Monitorar e denunciar avaliações falsas.
-- Enviar relatórios mensais de evolução da nota média.
-
-A **TMJL Marketing Local** oferece gestão completa de reputação no Google Meu Negócio para empresas de qualquer cidade.
+Responder avaliações é uma parte do trabalho no perfil. Para o resto, veja [SEO no Google Meu Negócio](/blog/seo-google-meu-negocio/) ou a [otimização do Google Meu Negócio](/google-meu-negocio/), que inclui a gestão mensal como opção.
 
 ## Perguntas frequentes
 
 ### Preciso responder avaliações positivas?
 
-Sim. Responder positivas reforça o relacionamento, mostra atividade e agradece publicamente ao cliente.
-
-### Qual o tempo ideal para responder uma avaliação negativa?
-
-O ideal é em até 24 horas. Quanto mais rápido, melhor a impressão para quem está lendo.
+O Google recomenda responder às avaliações como prática. Nas positivas, a resposta agradece e mostra que a empresa está atenta.
 
 ### Posso pedir para o cliente mudar a nota?
 
-Não peça publicamente. Você pode resolver a situação no privado e, se o cliente ficar satisfeito, ele mesmo pode decidir alterar. Não insista.
+Você pode resolver o problema no privado. Oferecer qualquer coisa em troca da mudança é proibido.
 
-### Avaliações falsas prejudicam o ranqueamento?
+### Quanto tempo a resposta leva para aparecer?
 
-Avaliações falsas podem ser denunciadas. Se permanecerem, respondam de forma profissional. O Google remove milhões de avaliações falsas todos os anos.
+Em geral até 10 minutos, mas a análise do Google pode levar até 30 dias.
 
-### A TMJL responde avaliações pelo meu perfil?
+### O Google remove avaliação negativa se eu pedir?
 
-Sim. A gestão de reputação e respostas a avaliações faz parte dos nossos serviços de gestão mensal do Google Meu Negócio.
+Só se ela violar a política de conteúdo. Não discordar da avaliação não é motivo.
 
-## Conclusão
+### Posso usar IA para escrever as respostas?
 
-Responder avaliações no Google Meu Negócio é uma das ações de marketing local com maior retorno. Custa pouco tempo, mas transmite muita confiança. Use o framework AERO, responda rápido, personalize e nunca deixe uma avaliação sem resposta.
-
-Se você quer uma gestão profissional de avaliações, a **TMJL Marketing Local** pode cuidar disso para você.
-
-[Falar com a TMJL](/contato/)
-
----
+Pode ajudar no rascunho. Revise sempre: a resposta precisa citar o caso real e soar como a sua empresa.
 
 ## Fontes
 
-- Google Business Profile Help, "Gerenciar avaliações de clientes" — https://support.google.com/business/answer/3474050?hl=pt-BR
-- Google Business Profile Help, "Tips to get more reviews" — https://support.google.com/business/answer/3474122
-- Searchlab, "Google Business Profile Statistics 2026", 2026 — https://searchlab.nl/en/statistics/google-business-profile-statistics-2026
-- SAL Estratégias, "Otimização de Google Meu Negócio 2026: O Algoritmo de Frescor", 2026 — https://www.salestrategias.com.br/otimizacao-google-meu-negocio-2026-algoritmo-frescor/
-- Eixo Local, "Como Responder Avaliações no Google: 25 Modelos Prontos", 2026 — https://eixo.app/blog/como-responder-avaliacoes-no-google
-- Eixo Local, "Como Responder Avaliação Negativa no Google: 10 Modelos", 2026 — https://eixo.app/blog/como-responder-avaliacao-negativa-google
+GOOGLE. **Conteúdo proibido e restrito**. Política de conteúdo de contribuições de usuários do Maps, [2026a]. Disponível em: https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Denunciar avaliações impróprias no seu Perfil da Empresa**. Ajuda do Perfil da Empresa no Google, [2026b]. Disponível em: https://support.google.com/business/answer/4596773?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Dicas para receber mais avaliações**. Ajuda do Perfil da Empresa no Google, [2026c]. Disponível em: https://support.google.com/business/answer/3474122?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Gerenciar avaliações de clientes**. Ajuda do Perfil da Empresa no Google, [2026d]. Disponível em: https://support.google.com/business/answer/3474050?hl=pt-BR. Acesso em: 16 dez. 2026.

@@ -2,26 +2,42 @@
 title: "Minha empresa não aparece no Google: motivos e como resolver"
 description: "Minha empresa não aparece no Google: como o Google escolhe quem aparece, os motivos mais comuns, como fazer o diagnóstico e quanto tempo leva para corrigir."
 pubDate: 2026-11-20
-updatedDate: 2026-12-06
+updatedDate: 2026-12-16
 author: "Jefferson Lourenço"
 tags: ["Google Meu Negócio", "Diagnóstico", "SEO local"]
 image: "/panoramas/delicia-do-iraja/cards/01-poster.webp"
 servico: "/google-meu-negocio/"
 ---
 
-Você pesquisa o seu serviço no Google, aparece o concorrente da rua de trás e a sua empresa não está lá. Isso tem explicação, e na maioria das vezes tem solução.
+Quando a sua empresa não aparece no Google, há quatro situações comuns. O perfil não existe ou não foi verificado, está suspenso, está incompleto ou perde para concorrentes mais relevantes. Cada caso tem um caminho diferente para resolver.
 
-Neste artigo eu mostro como o Google decide quem aparece no mapa, os motivos mais comuns para uma empresa sumir e um checklist para resolver.
+Este guia é para o dono de negócio local que pesquisa o próprio serviço e só encontra o concorrente.
+
+**O que você vai ver neste guia:**
+
+- como o Google decide quem aparece no mapa;
+- os 8 motivos mais comuns para a empresa sumir;
+- um diagnóstico rápido, passo a passo;
+- o que fazer quando o problema é o site;
+- um checklist final.
+
+## Resumo rápido
+
+| Situação | Causa provável | O que fazer |
+|---|---|---|
+| Nem o nome da empresa aparece | Perfil inexistente, não verificado ou suspenso | Ver o aviso no painel e verificar ou recuperar |
+| Aparece pelo nome, mas não pelo serviço | Pouca relevância ou destaque | Completar o perfil e pedir avaliações |
+| O site não aparece | Páginas ainda não indexadas | Search Console e sitemap |
 
 ## Como o Google decide quem aparece
 
-Nos resultados locais, o Google considera três fatores, conforme a própria ajuda do Perfil da Empresa:
+Nos resultados locais, o Google considera principalmente três fatores (GOOGLE, [2026a]):
 
 - **Relevância**: o quanto o perfil combina com o que a pessoa buscou.
 - **Distância**: a proximidade entre a empresa e quem está buscando.
-- **Proeminência**: o quanto a empresa é conhecida, com avaliações, fotos, menções e atividade.
+- **Destaque**: o quanto a empresa é conhecida. Entram aqui, por exemplo, as menções em outros sites e as avaliações.
 
-A distância você não controla. A relevância e a proeminência, sim.
+A distância você não controla. A relevância e o destaque, sim. E não há como pagar por uma posição melhor no mapa (GOOGLE, [2026a]).
 
 ## Os motivos mais comuns para uma empresa não aparecer no Google
 
@@ -31,7 +47,7 @@ Sem Perfil da Empresa verificado, a empresa não aparece no mapa. Ter CNPJ ou si
 
 ### 2. O perfil está suspenso
 
-Nome com palavras-chave, endereço que não recebe clientes ou perfil duplicado podem levar à suspensão. O perfil some até ser recuperado.
+Nome com palavras-chave, endereço que não recebe clientes ou perfil duplicado podem levar à suspensão (GOOGLE, [2026b]). O perfil some até ser recuperado.
 
 ### 3. A categoria está errada ou genérica
 
@@ -67,7 +83,7 @@ Avaliações e respostas fazem parte da proeminência. Um perfil sem avaliaçõe
 
 ## Minha empresa já está verificada e mesmo assim não aparece
 
-Quando o painel não mostra nenhum aviso, o perfil existe e está publicado. Nesse caso o problema quase nunca é técnico: a empresa aparece para o nome dela, mas perde para os concorrentes nas buscas pelo serviço. Aí entram os motivos 3, 4, 5, 7 e 8 acima, e o caminho é melhorar a relevância e a proeminência do perfil. Perfil recém-verificado também leva alguns dias para aparecer de forma estável.
+Quando o painel não mostra nenhum aviso, o perfil existe e está publicado. Nesse caso, o problema quase nunca é técnico. A empresa aparece para o próprio nome, mas perde para os concorrentes nas buscas pelo serviço. Aí entram os motivos 3, 4, 5, 7 e 8 acima, e o caminho é melhorar a relevância e o destaque do perfil.
 
 ## E se o problema for o site da empresa?
 
@@ -75,13 +91,13 @@ O Perfil da Empresa e o site são coisas diferentes. Se o que não aparece é o 
 
 1. Pesquise `site:seudominio.com.br` no Google para ver quais páginas já estão no índice.
 2. Cadastre o domínio no Google Search Console e envie o sitemap.
-3. No relatório de páginas, veja quais estão como "Detectada, atualmente não indexada" e use a inspeção de URL para pedir a indexação das mais importantes.
+3. No relatório de indexação de páginas, veja quais estão como "Detectada, atualmente não indexada". Use a inspeção de URL para pedir a indexação das mais importantes (GOOGLE, [2026c]).
 
 Site novo costuma levar semanas para ter todas as páginas indexadas. Links de outros sites e links internos entre as suas páginas ajudam o Google a encontrá-las.
 
 ## Quanto tempo leva para aparecer depois das correções
 
-Depende do problema. Uma verificação concluída faz o perfil aparecer em pouco tempo; uma suspensão depende da análise do Google; e ganhar posição com o perfil completo leva semanas ou meses, porque também depende da concorrência.
+Depende do problema. Uma verificação concluída faz o perfil aparecer. Uma suspensão depende da análise do Google. Já ganhar posição leva mais tempo, porque também depende da concorrência. O Google não informa prazo para isso.
 
 ## Checklist para a sua empresa aparecer no Google
 
@@ -95,6 +111,16 @@ Depende do problema. Uma verificação concluída faz o perfil aparecer em pouco
 - Sem perfis duplicados
 - Avaliações pedidas a clientes reais e todas respondidas
 
+## Resumindo
+
+- O Google ordena o mapa por relevância, distância e destaque.
+- Se nem o nome aparece, o problema está no perfil: verificação, suspensão ou duplicidade.
+- Se aparece só pelo nome, falta relevância e destaque.
+- Site é outra coisa: confira a indexação no Search Console.
+- Use o checklist acima e acompanhe os números do painel.
+
+Para o passo a passo de otimização, leia [SEO no Google Meu Negócio](/blog/seo-google-meu-negocio/). Se quiser que eu olhe o seu perfil, o trabalho começa pelo diagnóstico de 10 pontos da [otimização do Google Meu Negócio](/google-meu-negocio/).
+
 ## Perguntas frequentes
 
 ### Como deixar minha empresa aparecer no Google?
@@ -103,7 +129,7 @@ Criando e verificando o Perfil da Empresa no Google e mantendo o perfil completo
 
 ### Por que não consigo verificar minha empresa no Google?
 
-Os motivos mais comuns são dados diferentes entre o perfil e a realidade, endereço que não recebe clientes ou tentativas repetidas. Siga o método de verificação que o Google oferecer para o seu caso.
+Os motivos mais comuns são dados diferentes entre o perfil e a realidade, endereço que não recebe clientes ou tentativas repetidas. Siga o método de verificação que o Google oferecer para o seu caso (GOOGLE, [2026d]).
 
 ### Quanto tempo demora para aparecer minha empresa no Google?
 
@@ -113,4 +139,12 @@ Depois de verificado, o perfil começa a aparecer. Subir de posição leva mais 
 
 Criar e manter o Perfil da Empresa é gratuito. Pagar só é necessário para anunciar ou para contratar quem faça a otimização. Veja [quanto custa otimizar o Google Meu Negócio](/blog/quanto-custa-otimizar-google-meu-negocio/) e, se ainda não tem perfil, o [passo a passo para colocar seu negócio no Google](/blog/como-colocar-meu-negocio-no-google/).
 
-Se quiser que eu olhe o seu perfil, o trabalho começa pelo [diagnóstico de 10 pontos da otimização do Google Meu Negócio](/google-meu-negocio/).
+## Fontes
+
+GOOGLE. **Dicas para melhorar sua classificação local no Google**. Ajuda do Perfil da Empresa no Google, [2026a]. Disponível em: https://support.google.com/business/answer/7091?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Diretrizes para representar sua empresa no Google**. Ajuda do Perfil da Empresa no Google, [2026b]. Disponível em: https://support.google.com/business/answer/3038177?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Relatório de indexação de páginas**. Ajuda do Search Console, [2026c]. Disponível em: https://support.google.com/webmasters/answer/7440203?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Verificar sua empresa no Google**. Ajuda do Perfil da Empresa no Google, [2026d]. Disponível em: https://support.google.com/business/answer/7107242?hl=pt-BR. Acesso em: 16 dez. 2026.

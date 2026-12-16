@@ -1,217 +1,138 @@
 ---
-title: "SEO no Google Meu Negócio: como ranquear seu perfil em 2026"
-description: "SEO no Google Meu Negócio: o que é, como o Google ranqueia perfis locais e o passo a passo para otimizar categoria, descrição, fotos, posts e avaliações."
+title: "SEO no Google Meu Negócio: como ranquear seu perfil"
+description: "SEO no Google Meu Negócio: como o Google classifica os perfis no mapa, o que você controla, o passo a passo de otimização e os erros que levam à suspensão."
 pubDate: 2026-08-11
-updatedDate: 2026-11-20
+updatedDate: 2026-12-16
 author: "Jefferson Lourenço"
 tags: ["Google Meu Negócio", "SEO local", "Ranqueamento"]
 image: "/panoramas/barbearia-di-souza/cards/02-poster.webp"
 servico: "/google-meu-negocio/"
 ---
 
-Em 2026, **100% das buscas locais no Brasil mostram o bloco do Google Maps** — e em 90% dos casos ele aparece antes do primeiro resultado orgânico. Ou seja, se o seu negócio não está bem posicionado no Google Meu Negócio (hoje chamado de Perfil da Empresa no Google), você está perdendo clientes antes mesmo de começarem a rolar a página.
+SEO no Google Meu Negócio é o trabalho de ajustar o Perfil da Empresa para ele aparecer mais vezes e mais alto no mapa. O Google usa três fatores para isso: relevância, distância e destaque (GOOGLE, [2026b]). A distância você não muda. A relevância e o destaque dependem do que você faz no perfil.
 
-A boa notícia? O ranqueamento local é menos sobre dinheiro e mais sobre **consistência de informações, atividade do perfil e reputação**. Neste guia, vou mostrar o que realmente funciona para colocar uma empresa no topo do mapa — com dados, exemplos práticos e um checklist que você pode aplicar hoje.
+Este guia é para donos de negócio local que já têm perfil, ou vão criar um, e querem entender o que de fato move a posição.
 
-> **Key Takeaways**
-> - O mapa do Google aparece em **100% das buscas locais** no Brasil e fica acima do primeiro resultado em 90% delas.
-> - O ranqueamento depende de **três pilares**: relevância, proximidade e proeminência.
-> - O top 3 do mapa tem nota média de **4,8 estrelas** e mediana de apenas **26 avaliações**.
-> - Perfis completos geram **4x mais visitas ao site**, **80% mais aparições** e **42% mais rotas**.
+**O que você vai ver neste guia:**
 
+- como o Google decide a ordem do mapa;
+- o passo a passo para otimizar o perfil;
+- os erros que derrubam ou suspendem o perfil;
+- quanto tempo leva e como acompanhar.
 
-## O que é SEO no Google Meu Negócio
+## Resumo rápido
 
-SEO no Google Meu Negócio é o conjunto de ajustes que faz o seu Perfil da Empresa aparecer mais alto no mapa e na busca local: categoria certa, descrição com palavras-chave, serviços cadastrados, fotos com localização, posts frequentes e avaliações respondidas. É SEO local aplicado ao perfil, e não ao site.
+| Fator | O que é | O que você pode fazer |
+|---|---|---|
+| Relevância | O quanto o perfil combina com a busca | Categoria certa, descrição e serviços completos |
+| Distância | A distância entre a empresa e quem busca | Pino no lugar certo; não dá para mudar |
+| Destaque | O quanto a empresa é conhecida | Avaliações, menções em outros sites, perfil ativo |
 
-## O que é o Google Meu Negócio e por que ele mudou de nome?
+## O que é o Google Meu Negócio hoje
 
-O Google Meu Negócio, agora chamado de **Perfil da Empresa no Google**, é a ficha digital que aparece no Google Maps e na busca quando alguém procura por um serviço perto de si. Ele reúne nome, endereço, telefone, horário, fotos, avaliações, postagens, perguntas e respostas — tudo em um único bloco visível no celular.
+O Google Meu Negócio passou a se chamar Perfil da Empresa no Google, ou Google Business Profile em inglês (GOOGLE BUSINESS PROFILE COMMUNITY, [2021?]). Muita gente ainda usa o nome antigo, e as duas expressões falam da mesma coisa: a ficha da empresa que aparece na Pesquisa e no Maps.
 
-Em 2026, o Google passou a chamar a ferramenta de **Google Business Profile** no mercado internacional e de **Perfil da Empresa no Google** em português. A funcionalidade continua a mesma: é o cartão de visitas digital do seu negócio. Quem otimiza esse cartão tem uma vantagem enorme sobre concorrentes que deixam o perfil incompleto ou abandonado.
+## Como o Google classifica os perfis no mapa
 
-Aqui no Rio, onde a concorrência por bairro é forte — especialmente em regiões como Vila da Penha, Centro, Zona Sul, Barra e Zona Norte — ter o perfil alinhado pode ser a diferença entre receber uma ligação ou ser ignorado.
+Segundo a ajuda do Perfil da Empresa, os resultados locais se baseiam principalmente em três fatores (GOOGLE, [2026b]):
 
-## Por que o Google Meu Negócio é tão importante?
+- **Relevância:** o quanto o perfil combina com o que a pessoa buscou. Por isso o Google pede informações completas e detalhadas.
+- **Distância:** a distância entre a empresa e quem busca. Se a pessoa não diz o local, o Google usa a localização que já conhece.
+- **Destaque:** o quanto a empresa é conhecida. Entram aqui, por exemplo, quantos sites mencionam a empresa e quantas avaliações ela tem.
 
-Em 2026, **46% de todas as buscas no Google** têm intenção local. No Brasil, buscas como “restaurante perto de mim” passam de 1 milhão por mês, “farmácia perto de mim” chega a 673 mil e “pizzaria perto de mim” tem 368 mil. 
+Sobre as avaliações, o Google é direto: quanto mais avaliações e notas positivas, melhor a classificação local (GOOGLE, [2026b]). E não há como pagar por uma posição melhor no mapa (GOOGLE, [2026b]). Anúncio é outra coisa e aparece marcado como patrocinado.
 
-Isso significa que o cliente já está procurando. A pergunta é: **ele vai encontrar você ou o concorrente?**
+## Passo a passo para otimizar o perfil
 
-Um estudo brasileiro mostrou que **96% dos consumidores pesquisam no Google antes de ligar ou visitar um negócio**. Outra pesquisa, do E-Commerce Brasil em parceria com o Reclame Aqui, apontou que:
+### 1. Verifique o perfil
 
-- **96,54%** leem reviews do Google antes de decidir onde ir.
-- **39,66%** consideram a **quantidade de avaliações** o fator mais importante.
-- **38,97%** levam em conta a **nota média** do local.
-- **35,20%** valorizam **informações completas no perfil**.
+Sem verificação, o perfil não aparece completo. O Google escolhe os métodos disponíveis para cada empresa. Veja os detalhes em [como colocar seu negócio no Google](/blog/como-colocar-meu-negocio-no-google/).
 
-Ou seja: não adianta só existir no mapa. É preciso parecer ativo, confiável e relevante.
+### 2. Use o nome real da empresa
 
-## Os 3 pilares do ranqueamento local segundo o próprio Google
+O nome no perfil deve ser o mesmo da fachada, do site e dos impressos. Acrescentar palavra-chave, cidade ou serviço ao nome é proibido e pode suspender o perfil (GOOGLE, [2026c]).
 
-O Google deixa claro que o ranqueamento local se baseia em três fatores principais:
+### 3. Escolha bem a categoria principal
 
-### 1. Relevância
+A categoria principal diz ao Google o que a empresa é. Escolha a mais específica para o que você faz e use as secundárias só para o que também é verdade.
 
-Quão bem o perfil corresponde ao que a pessoa buscou. Para melhorar a relevância:
+### 4. Preencha todas as informações
 
-- Escolha a **categoria principal correta**. Esse é um dos sinais mais fortes.
-- Adicione categorias secundárias que façam sentido.
-- Preencha a descrição com termos que o cliente realmente usa.
-- Cadastre serviços e produtos com nomes e descrições completas.
-- Mantenha o NAP — **Nome, Endereço e Telefone** — idêntico em todos os lugares.
+Horário, telefone, site, área de atendimento, atributos, descrição, serviços e produtos. O Google afirma que empresas com informações completas e precisas têm mais chances de aparecer na pesquisa local (GOOGLE, [2026b]).
 
-### 2. Proximidade
+### 5. Escreva a descrição e os serviços com as palavras do cliente
 
-A distância entre o negócio e quem está pesquisando. Esse fator você não controla diretamente, mas pode compensar com os outros dois. Mantenha o pino do mapa na localização exata e evite endereços virtuais ou genéricos.
+Explique o que você faz e para quem, com os termos que o cliente usa para buscar. Escreva para pessoas, sem repetir palavras-chave.
 
-### 3. Proeminência
+### 6. Publique fotos reais
 
-Quão conhecido e confiável o negócio é na web. Sinais de proeminência incluem:
+Fachada, ambiente, equipe e serviços. O Google diz que fotos e vídeos ajudam a mostrar o que a empresa oferece (GOOGLE, [2026b]). Para os arquivos, a recomendação é JPG ou PNG, de 10 KB a 5 MB (GOOGLE, [2026d]).
 
-- Quantidade, nota e recência das avaliações.
-- Menções em diretórios locais e sites de confiança.
-- Backlinks de qualidade apontando para o site.
-- Atividade constante no perfil: posts, fotos, respostas.
-- Volume de buscas pelo nome da marca.
+### 7. Peça e responda avaliações
 
-A proeminência é o fator de longo prazo. É aqui que a maioria dos concorrentes desiste — e onde você pode ganhar terreno com consistência.
+Peça avaliações a clientes reais, sem oferecer nada em troca. Oferecer desconto, brinde ou pagamento por avaliação é engajamento falso e é proibido (GOOGLE, [2026a]). Responda todas, com educação e sem expor dados do cliente. O passo a passo está em [como responder avaliações no Google](/blog/como-responder-avaliacoes-no-google/).
 
-## Checklist prático de SEO no Google Meu Negócio
+### 8. Mantenha o perfil ativo
 
-Se você quer aparecer no topo do mapa, siga este passo a passo:
+Atualize horários de feriado, publique novidades e troque as fotos quando o espaço mudar. Informação desatualizada faz o cliente perder a viagem.
 
-### 1. Verifique e reivindique o perfil
+### 9. Deixe o site igual ao perfil
 
-Sem verificação, o perfil não ranqueia de verdade. O Google envia um código postal ou faz a validação por telefone/vídeo. Não ignore este passo.
+Nome, endereço e telefone devem ser os mesmos no site, no perfil e nos outros cadastros da internet. O site também pode reforçar cada serviço com uma página própria. Veja como funciona a [criação de sites](/criacao-de-sites/) e [quanto custa um site profissional](/blog/quanto-custa-um-site-profissional/).
 
-### 2. Preencha 100% dos campos
+## Erros que derrubam ou suspendem o perfil
 
-Inclua nome comercial real, endereço completo, telefone, site, horário de funcionamento, feriados, atributos (pagamento, acessibilidade, ambiente), descrição e serviços. Perfis completos geram muito mais interações.
+- **Palavra-chave no nome.** É contra as diretrizes e pode levar à suspensão (GOOGLE, [2026c]).
+- **Escritório virtual.** Endereço alugado onde a empresa não funciona não se qualifica para ter perfil (GOOGLE, [2026c]).
+- **Endereço à mostra em empresa que atende na casa do cliente.** Nesse caso, o endereço deve ficar oculto e a área de atendimento, preenchida (GOOGLE, [2026c]).
+- **Avaliações compradas ou trocadas por desconto.** É engajamento falso (GOOGLE, [2026a]).
+- **Dados diferentes em cada lugar.** Nome, endereço e telefone divergentes confundem o cliente e o Google.
 
-### 3. Use palavras-chave locais na descrição
+## Quanto tempo leva para subir no mapa
 
-Não encha de palavras-chave, mas mencione naturalmente:
+O Google não informa prazo. A posição depende da concorrência na sua região e do quanto o perfil melhora em relevância e destaque. O que dá para fazer é acompanhar os números do painel mês a mês: pessoas que viram o perfil, ligações, rotas e cliques no site.
 
-- O bairro e a cidade.
-- Os principais serviços.
-- O diferencial do negócio.
+## Resumindo
 
-Exemplo: *"A TMJL Marketing Local é especialista em criação e otimização de perfis no Google Meu Negócio para empresas de todo o Brasil."*
+- O Google classifica o mapa por relevância, distância e destaque.
+- Não dá para pagar por posição no mapa. Anúncio é separado.
+- Nome real, categoria certa e perfil completo são a base.
+- Avaliações reais, pedidas sem recompensa, pesam no destaque.
+- Palavra-chave no nome e escritório virtual são os erros mais caros.
+- Acompanhe os números do painel todo mês.
 
-### 4. Cadastre serviços e produtos
-
-Não deixe essa aba vazia. Cada serviço é uma oportunidade de ranquear para uma busca específica. Inclua nome, descrição, preço (se fizer sentido) e foto.
-
-### 5. Publique fotos e vídeos novos toda semana
-
-Perfis ativos com fotos recentes recebem mais engajamento. Priorize:
-
-- Fachada do estabelecimento.
-- Ambiente interno.
-- Equipe em atendimento.
-- Produtos ou serviços sendo entregues.
-- Fotos com geotag na localização da empresa.
-
-### 6. Mantenha um calendário de postagens
-
-O Google Posts são atualizações curtas que aparecem no perfil. Publique no mínimo uma vez por semana com:
-
-- Ofertas, novidades ou serviços em destaque.
-- Chamada para ação clara: "Ligue agora", "Peça um orçamento", "Visite nosso endereço".
-- Palavras-chave locais no texto.
-
-### 7. Responda todas as avaliações
-
-Tanto positivas quanto negativas. O ideal é responder em até 48 horas. Isso mostra atividade e cuidado com o cliente. Inclua palavras-chave de forma natural nas respostas.
-
-### 8. Use a seção de Perguntas e Respostas
-
-Cadastre preventivamente as dúvidas mais comuns dos clientes e responda oficialmente. Isso reduz fricção na decisão de compra e fortalece a relevância do perfil.
-
-### 9. Sincronize o site com o perfil
-
-O site precisa reforçar o que está no Google Meu Negócio:
-
-- Mesmo NAP em destaque.
-- Páginas dedicadas por serviço e região.
-- Schema LocalBusiness implementado.
-- Mapa embutido na página de contato.
-
-### 10. Acompanhe os números mensalmente
-
-Use o painel de insights do Google Meu Negócio para medir:
-
-- Visualizações do perfil.
-- Ligações, cliques no site e rotas solicitadas.
-- Origem das buscas: direta ou por descoberta.
-- Quantidade e nota das avaliações.
-
-## Erros que quebram o ranqueamento
-
-Alguns erros comuns impedem o perfil de crescer:
-
-- **Keyword stuffing no nome do negócio.** O nome deve ser o nome real. Adicionar palavras-chave artificialmente pode causar suspensão.
-- **Endereço virtual em coworking sem autorização.** Se você atende a domicílio, configure área de atendimento em vez de endereço falso.
-- **NAP inconsistente.** Telefone ou endereço diferentes no site, no perfil e nos diretórios confundem o Google.
-- **Perfil abandonado.** Sem postagens, fotos novas ou respostas, o Google entende que o negócio está inativo.
-- **Comprar avaliações.** É contra as diretrizes do Google e pode derrubar a nota ou suspender o perfil.
-
-## Quanto tempo leva para ranquear?
-
-Não existe prazo exato, mas a experiência com clientes mostra um padrão:
-
-- **Primeiras melhorias visíveis:** 30 a 60 dias após o perfil completo e ativo.
-- **Entrada no top 10 do mapa:** 2 a 4 meses, dependendo da concorrência do bairro.
-- **Top 3 consistente:** 4 a 8 meses de trabalho contínuo com avaliações, posts e otimização.
-
-Negócios em regiões competitivas, como Centro e Zona Sul, podem demorar mais. Negócios em bairros com menos concorrência, como parte da Zona Norte e Zona Oeste, costumam ver resultados mais rápidos.
-
-## Pronto para colocar seu negócio no mapa?
-
-Ranquear no Google Meu Negócio exige técnica, constância e atenção aos detalhes. Se você não tem tempo para cuidar disso sozinho, a **TMJL Marketing Local** pode assumir essa tarefa ([veja como funciona a otimização](/google-meu-negocio/)).
-
-Atendemos empresas de toda a cidade do Rio, com foco especial na **Zona Norte**, incluindo Vila da Penha, Vicente de Carvalho, Irajá e bairros vizinhos. Fale com a gente pelo WhatsApp e receba uma proposta personalizada.
-
-<a href="/contato/" class="text-accent font-semibold hover:text-accent-light transition-colors">Solicitar orçamento →</a>
+Se quiser que alguém faça isso por você, veja como funciona a [otimização do Google Meu Negócio](/google-meu-negocio/). Se o seu perfil não aparece de jeito nenhum, comece por [minha empresa não aparece no Google](/blog/minha-empresa-nao-aparece-no-google/).
 
 ## Perguntas frequentes
 
-### O Google Meu Negócio ainda existe em 2026?
+### O Google Meu Negócio ainda existe?
 
-Sim, mas agora chama-se **Perfil da Empresa no Google** (Google Business Profile). A funcionalidade continua a mesma: é a ficha do seu negócio no Google Maps e na busca.
+Sim. Agora se chama Perfil da Empresa no Google, e continua sendo a ficha da empresa na Pesquisa e no Maps.
 
-### Posso ranquear sem ter endereço físico?
+### Posso ter perfil sem endereço físico aberto ao público?
 
-Se você presta serviço a domicílio, pode configurar uma **área de atendimento** em vez de endereço comercial. O importante é ser honesto sobre onde atua.
+Sim, se você atende o cliente no local dele. Nesse caso, oculte o endereço e informe a área de atendimento. Empresa somente on-line não se qualifica.
 
-### Quantas avaliações preciso para entrar no top 3?
+### Dá para pagar para ficar em primeiro no mapa?
 
-O estudo brasileiro mostrou que o top 3 do mapa tem mediana de apenas **26 avaliações**. A qualidade, recência e respostas contam tanto quanto a quantidade.
+Não. O Google diz que não há como pagar por uma classificação local melhor. Anúncios aparecem separados, marcados como patrocinados.
 
-### Quanto custa otimizar um perfil?
+### Posso colocar a cidade no nome da empresa?
 
-O investimento varia conforme o estado atual do perfil, a concorrência local e os serviços contratados. A TMJL oferece planos personalizados de criação, otimização e gestão mensal.
+Só se ela fizer parte do nome real, usado na fachada e nos documentos. Acrescentar a cidade para ranquear é proibido.
 
-### Posts no Google Meu Negócio realmente ajudam a ranquear?
+### Quanto custa otimizar o perfil?
 
-Sim. Perfis ativos com postagens regulares sinalizam relevância e mantêm o negócio presente para quem busca. Posts também são ótimos para destacar promoções e serviços.
-
-## Conclusão
-
-O Google Meu Negócio é o canal mais decisivo para qualquer negócio local. Com o mapa aparecendo em 100% das buscas locais, otimizar o perfil deixou de ser opcional e virou prioridade.
-
-Os três pilares — **relevância, proximidade e proeminência** — dão o caminho. O checklist deste guia dá as ações. Agora é aplicar com consistência. Se quiser acelerar o resultado, a **TMJL Marketing Local** está à disposição.
-
----
+O perfil é gratuito. O custo é do trabalho de quem otimiza. Veja [quanto custa otimizar o Google Meu Negócio](/blog/quanto-custa-otimizar-google-meu-negocio/).
 
 ## Fontes
 
-- SEONextbr, "Google Meu Negócio em 100% das buscas locais; IA em 10%", julho 2026 — https://www.seonextbr.com.br/blog/estudo/google-meu-negocio-busca-local/
-- Oxigenweb, "Google Meu Negócio: guia para dominar o mapa em 2026", 2026 — https://www.oxigenweb.com.br/artigos/google-meu-negocio/
-- Oneck Creative, "Google Meu Negócio: o guia de SEO local que 96% dos seus clientes já usam", 2026 — https://oneckcreative.com.br/blog/google-meu-negocio-seo-local
-- E-Commerce Brasil, "Pesquisa comprova que reviews no Google são determinantes", 2025 — https://www.ecommercebrasil.com.br/artigos/pesquisa-comprova-que-reviews-no-google-sao-determinantes-para-atrair-clientes-para-loja-fisica
-- Google Business Profile Help, "Tips to improve your local ranking on Google" — https://support.google.com/business/answer/4454429
-- PMTurbo, "Fatores de Ranqueamento do Google Meu Negócio", 2025 — https://pmturbo.com/google-meu-negocio/fatores-de-ranqueamento-gbp/
-- DammG Academy, "Como funciona o Google Meu Negócio?", 2026 — https://academy.dammg.com.br/como-funciona-o-google-meu-negocio/
-- Escola de SEO, "25 Fatores de Ranking Google Meu Negócio 2026", 2026 — https://escoladeseo.com/fatores-de-ranking-google-meu-negocio-2026/
+GOOGLE. **Conteúdo proibido e restrito**. Política de conteúdo de contribuições de usuários do Maps, [2026a]. Disponível em: https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Dicas para melhorar sua classificação local no Google**. Ajuda do Perfil da Empresa no Google, [2026b]. Disponível em: https://support.google.com/business/answer/7091?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Diretrizes para representar sua empresa no Google**. Ajuda do Perfil da Empresa no Google, [2026c]. Disponível em: https://support.google.com/business/answer/3038177?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE. **Gerenciar fotos e vídeos do Perfil da Empresa**. Ajuda do Perfil da Empresa no Google, [2026d]. Disponível em: https://support.google.com/business/answer/6103862?hl=pt-BR. Acesso em: 16 dez. 2026.
+
+GOOGLE BUSINESS PROFILE COMMUNITY. **Introducing new updates to Business Profile**. Comunidade do Perfil da Empresa no Google, [2021?]. Disponível em: https://support.google.com/business/thread/133876833/introducing-new-updates-to-business-profile?hl=en. Acesso em: 16 dez. 2026.
