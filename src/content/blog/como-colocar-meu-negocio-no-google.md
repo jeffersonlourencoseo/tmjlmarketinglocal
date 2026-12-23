@@ -48,7 +48,7 @@ Tenha em mãos:
 - Uma conta Google (de preferência uma conta da empresa, não pessoal).
 - O nome da empresa exatamente como ela é conhecida.
 - Endereço completo, ou a área de atendimento, se você atende na casa do cliente.
-- Telefone, WhatsApp e site, se tiver.
+- Telefone, WhatsApp e site, se tiver. Para o botão de WhatsApp, veja [como colocar WhatsApp no Google Meu Negócio](/blog/como-colocar-whatsapp-no-google-meu-negocio/).
 - Horário de funcionamento.
 - Algumas fotos reais: fachada, ambiente e serviços.
 

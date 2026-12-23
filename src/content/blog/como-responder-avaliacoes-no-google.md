@@ -108,7 +108,7 @@ A análise normalmente leva vários dias, e o andamento aparece na Ferramenta de
 ## Como receber mais avaliações reais
 
 - **Peça logo depois do atendimento**, enquanto a experiência está fresca.
-- **Envie o link ou o QR code de avaliação** do seu perfil, que o Google permite gerar (GOOGLE, [2026c]).
+- **Envie o link ou o QR code de avaliação** do seu perfil, que o Google permite gerar (GOOGLE, [2026c]). O passo a passo está em [link e QR code de avaliação do Google](/blog/link-e-qr-code-de-avaliacao-do-google/).
 - **Peça a todos os clientes**, não só aos que você acha que vão elogiar.
 - **Responda as avaliações que chegarem.** Isso mostra que a empresa lê e se importa.
 
